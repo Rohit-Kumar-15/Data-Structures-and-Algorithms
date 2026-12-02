@@ -4,7 +4,7 @@
 #         self.val = val
 #         self.next = next
 class Solution:
-    def reverseList(self, head: ListNode | None) -> ListNode | None:
+    def reverseList(self, head):
         node = None
 
         while head:
