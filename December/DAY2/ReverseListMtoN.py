@@ -21,4 +21,4 @@ class Solution:
             temp.next = prev.next
             prev.next = temp
         
-        return head
+        return dummy.next
