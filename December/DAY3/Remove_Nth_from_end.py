@@ -1,4 +1,4 @@
-def removeNthFromEnd(self, head, n):
+def removeNthFromEnd(self, head, n, ListNode):
     dummy = ListNode(0)
     dummy.next = head
 
