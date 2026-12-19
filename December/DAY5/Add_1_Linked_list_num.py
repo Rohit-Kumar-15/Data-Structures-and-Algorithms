@@ -1,3 +1,4 @@
+from December.DAY1.Singly_Linked_List import Node
 def add1toLLno(l1):
     res = l1
 
@@ -11,7 +12,7 @@ def add1toLLno(l1):
         carry = l1.val//10
 
         if l1.next is None and carry:
-            l1.next = ListNode(carry)
+            l1.next = Node(carry)
 
         l1 = l1.next
 

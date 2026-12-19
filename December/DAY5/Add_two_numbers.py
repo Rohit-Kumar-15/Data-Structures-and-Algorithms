@@ -1,6 +1,9 @@
+from December.DAY1.Singly_Linked_List import Node
+
+
 class Solution:
-    def addTwoNumbers(self, l1: ListNode | None, l2: ListNode | None) -> ListNode | None:
-        dummy = ListNode()
+    def addTwoNumbers(self, l1, l2):
+        dummy = Node()
         tail = dummy
         sum = 0
 
@@ -17,19 +20,19 @@ class Solution:
         sum = get_val(l1) + get_val(l2)
 
         if sum == 0:
-            tail.next = ListNode(0)
+            tail.next = Node(0)
 
         while sum:
             digit = sum%10
-            tail.next = ListNode(digit)
+            tail.next = Node(digit)
             sum = sum//10
             tail = tail.next
         
         return dummy.next
 
 
-def addTwoNumbers(self, l1: ListNode | None, l2: ListNode | None) -> ListNode | None:
-    dummy = ListNode()
+def addTwoNumbers(self, l1, l2):
+    dummy = Node()
     res = dummy
 
     total = carry = 0
@@ -45,7 +48,7 @@ def addTwoNumbers(self, l1: ListNode | None, l2: ListNode | None) -> ListNode | 
         
         num = total%10
         carry = total//10
-        dummy.next = ListNode(num)
+        dummy.next = Node(num)
         dummy = dummy.next
 
     return res.next
