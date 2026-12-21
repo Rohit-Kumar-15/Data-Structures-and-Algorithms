@@ -17,6 +17,6 @@ def capitalizeTitle(self, title: str) -> str:
     return " ".join(res)
 
 """
-Time Complexity: O(n)
+Time Complexity: O(n^2)
 Space Complexity: O(n)
 """

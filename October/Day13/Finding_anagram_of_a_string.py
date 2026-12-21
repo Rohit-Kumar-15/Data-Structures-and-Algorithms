@@ -15,10 +15,10 @@ class Solution:
         
         
         for i in range(s_len):
-            s_count[ord(s[i]) - 97] += 1
+            s_count[ord(s[i]) - ord('a')] += 1
 
             if i >= p_len:
-                s_count[ord(s[i-p_len]) - 97] -= 1
+                s_count[ord(s[i-p_len]) - ord('a')] -= 1
 
             if p_count == s_count:
                 res.append(i - p_len + 1)
